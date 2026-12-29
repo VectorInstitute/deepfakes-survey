@@ -1,10 +1,10 @@
 # Coded data and codebook
 
-The final, human-verified codes for 63 detectors (Table 3) and 35 benchmarks (Table 6), coded against six forensic assumptions. The rules match Appendix A of the paper.
+The final, human-verified codes for 65 detectors (Table 3) and 35 benchmarks (Table 6), coded against six forensic assumptions. The rules match Appendix A of the paper.
 
 | File | Contents |
 |---|---|
-| [`detectors.csv`](detectors.csv) | 63 detectors |
+| [`detectors.csv`](detectors.csv) | 65 detectors |
 | [`benchmarks.csv`](benchmarks.csv) | 35 benchmarks |
 | [`forensic_coding.xlsx`](forensic_coding.xlsx) | Both tables in Excel, with counts |
 
@@ -12,7 +12,7 @@ The final, human-verified codes for 63 detectors (Table 3) and 35 benchmarks (Ta
 
 | Code | Assumption |
 |---|---|
-| A1 | A manipulated region leaves a boundary against authentic content |
+| A1 | Manipulation leaves a detectable boundary or localized inconsistency |
 | A2 | A generator leaves a stable, recoverable fingerprint |
 | A3 | Test data resemble the detector's training data |
 | A4 | Forensic signals survive post-generation processing |
@@ -55,12 +55,12 @@ Applying the criteria:
 
 | Code | Detectors D | M | n/a | Benchmarks C | U | N |
 |---|---:|---:|---:|---:|---:|---:|
-| A1 | 19 | 4 | 40 | 16 | 2 | 17 |
-| A2 | 18 | 41 | 4 | 17 | 16 | 2 |
-| A3 | 17 | 44 | 2 | 21 | 10 | 4 |
-| A4 | 57 | 6 | 0 | 4 | 12 | 19 |
-| A5a | 46 | 17 | 0 | 8 | 5 | 22 |
-| A5b | 10 | 0 | 53 | 1 | 3 | 31 |
+| A1 | 20 | 5 | 40 | 16 | 2 | 17 |
+| A2 | 18 | 43 | 4 | 17 | 16 | 2 |
+| A3 | 16 | 46 | 3 | 21 | 10 | 4 |
+| A4 | 58 | 7 | 0 | 4 | 12 | 19 |
+| A5a | 47 | 18 | 0 | 8 | 5 | 22 |
+| A5b | 11 | 0 | 54 | 1 | 3 | 31 |
 
 ## Coding and agreement
 

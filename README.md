@@ -10,7 +10,7 @@
   <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7761419"><img src="https://img.shields.io/badge/SSRN-7761419-b31b1b" alt="SSRN preprint"></a>
   <a href="https://vectorinstitute.github.io/deepfakes-survey/"><img src="https://img.shields.io/badge/Website-project%20page-2E3D4F" alt="Project website"></a>
   <a href="https://vectorinstitute.github.io/deepfakes-survey/map.html"><img src="https://img.shields.io/badge/Paper%20map-explore-4b35a3" alt="Paper map"></a>
-  <a href="#papers"><img src="https://img.shields.io/badge/Corpus-242%20works-blue" alt="Corpus: 242 works"></a>
+  <a href="#papers"><img src="https://img.shields.io/badge/Corpus-244%20works-blue" alt="Corpus: 244 works"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow" alt="MIT license"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="Pull requests welcome"></a>
 </p>
@@ -21,7 +21,7 @@
 
 ---
 
-Deepfake detection is usually measured on curated benchmarks, yet synthetic video often reaches audiences through social media platforms that compress, resize, re-encode, crop, and repost it. This survey reviews 242 works across the full lifecycle, from generation and detection to distribution, provenance, and remediation, and asks:
+Deepfake detection is usually measured on curated benchmarks, yet synthetic video often reaches audiences through social media platforms that compress, resize, re-encode, crop, and repost it. This survey reviews 244 works across the full lifecycle, from generation and detection to distribution, provenance, and remediation, and asks:
 
 > **Does the evidence a detector depends on still exist when a decision has to be made?**
 
@@ -44,12 +44,12 @@ Deepfake detection is usually measured on curated benchmarks, yet synthetic vide
 
 ## Key findings
 
-From the 63 detectors and 35 benchmarks coded in the survey (§7):
+From the 65 detectors and 35 benchmarks coded in the survey (§7):
 
-- **Few detectors handle both new data and processing.** 44 address distribution shift (`A3`), six address signal loss after processing (`A4`), and only five do both.
-- **Few detectors that use local cues address the loss of boundary evidence.** `A1` applies to 23 detectors, and 19 of them depend on it.
-- **Generalization is often tested on the same pair.** 18 of the 44 detectors that address distribution shift train on FaceForensics++ and test on Celeb-DF.
-- **Foundation-model outputs are often untested.** 23 of the 63 detectors were explicitly tested on them.
+- **Few detectors handle both new data and processing.** 46 address distribution shift (`A3`), seven address signal loss after processing (`A4`), and only six do both.
+- **Few detectors that use local cues address the loss of boundary evidence.** `A1` applies to 25 detectors, and 20 of them depend on it.
+- **Generalization is often tested on the same pair.** 18 of the 46 detectors that address distribution shift train on FaceForensics++ and test on Celeb-DF.
+- **Foundation-model outputs are often untested.** 25 of the 65 detectors were explicitly tested on them.
 - **Platform tests are narrow.** Both video-upload studies cover only Facebook and YouTube, and none of the propagation studies reports how far a deepfake spreads before detection.
 - **Benchmarks rarely control processing.** Four of the 35 label it, only one labels jointly generated audio and video, and none controls all six factors.
 
@@ -75,7 +75,7 @@ Detectors rely on assumptions about the evidence available to them. The survey g
 ```
 deepfakes-survey/
 ├── README.md        the paper list
-├── data/            final A1–A5 codes for 63 detectors and 35 benchmarks, with the codebook
+├── data/            final A1–A5 codes for 65 detectors and 35 benchmarks, with the codebook
 ├── docs/            the project website and paper map
 ├── CONTRIBUTING.md  how to add a paper or dataset
 └── CITATION.cff     how to cite (GitHub's "Cite this repository" button)
@@ -85,7 +85,7 @@ The coding rules and agreement are in [`data/README.md`](data/README.md).
 
 ## Papers
 
-The works cited in the survey, grouped as in the paper's tables, newest first. The review synthesizes 242 works; the other cited works, such as prior surveys, provide context.
+The works cited in the survey, grouped as in the paper's tables, newest first. The review synthesizes 244 works; the other cited works, such as prior surveys, provide context.
 
 > `code` links go to official repositories from the authors. `data` links go to the official download or request page. Some datasets need an access form.
 
@@ -699,12 +699,14 @@ Section 4. Groups follow the methodological families of Table 3; the last two fo
 </details>
 
 <details>
-<summary><strong>Reasoning-based & agentic</strong> &nbsp;<sub>8 entries</sub></summary>
+<summary><strong>Reasoning-based & agentic</strong> &nbsp;<sub>10 entries</sub></summary>
 
 > Adds semantic and contextual evidence beyond a single signal-level modality (`A5a`). Combining tools helps only when their evidence is independent.
 
 **2026**
 
+- [2026] **A Multi-Agent Framework with Adaptive Orchestration for Explainable Multi-Modal Deepfake Detection** *Saoirse Barry et al.* [[paper](https://doi.org/10.3390/informatics13100163)]
+- [2026] **Hermes: An Evidence-Driven Agentic Framework for Trustworthy and Explainable AI-Generated Video Detection** *Shuaibo Li et al.* [[paper](https://proceedings.mlr.press/v306/li26be.html)]
 - [2026] **Skyra: AI-Generated Video Detection via Grounded Artifact Reasoning** *Yifei Li et al.* [[paper](https://doi.org/10.1109/cvpr54509.2026.00421)] [[code](https://github.com/JoeLeelyf/Skyra)]
 - [2026] **Veritas: Generalizable deepfake detection via pattern-aware reasoning** *Hao Tan et al.* [[paper](https://arxiv.org/abs/2508.21048)] [[code](https://github.com/EricTan7/Veritas)]
 
