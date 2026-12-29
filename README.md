@@ -1,5 +1,5 @@
 <h1 align="center">Deepfakes in the Foundation-Model Era</h1>
-<h3 align="center">A Survey of Forensics, Generation and Distribution Across the Social Media Lifecycle</h3>
+<h3 align="center">A Survey of Forensics, Generation, and Distribution Across the Social Media Lifecycle</h3>
 
 <p align="center">
   <b>Shaina Raza</b><sup>1</sup> · <b>Jessee Ho</b><sup>1</sup> · <b>Ahmed Y. Radwan</b><sup>1</sup> · <b>Mohamed Hafez</b><sup>1</sup> · <b>Siddharth Arora</b><sup>2</sup><br>
@@ -47,7 +47,7 @@ Deepfake detection is usually measured on curated benchmarks, yet synthetic vide
 From the 63 detectors and 35 benchmarks coded in the survey (§7):
 
 - **Few detectors handle both new data and processing.** 44 address distribution shift (`A3`), six address signal loss after processing (`A4`), and only five do both.
-- **Most boundary-based detectors still depend on a boundary.** `A1` applies to 23 detectors, and 19 of them depend on it.
+- **Few detectors that use local cues address the loss of boundary evidence.** `A1` applies to 23 detectors, and 19 of them depend on it.
 - **Generalization is often tested on the same pair.** 18 of the 44 detectors that address distribution shift train on FaceForensics++ and test on Celeb-DF.
 - **Foundation-model outputs are often untested.** 23 of the 63 detectors were explicitly tested on them.
 - **Platform tests are narrow.** Both video-upload studies cover only Facebook and YouTube, and none of the propagation studies reports how far a deepfake spreads before detection.
@@ -59,7 +59,7 @@ Detectors rely on assumptions about the evidence available to them. The survey g
 
 | | Assumption | What it buys a detector | When it fails |
 |:---:|---|---|---|
-| **A1** | A manipulated region leaves a **boundary** | Compositing seams; texture, resolution, colour and compression differences at the edit border | Fully synthetic video: every pixel is generated, so there is nothing to composite against |
+| **A1** | Manipulation leaves a detectable **boundary or localized inconsistency** | Compositing seams; texture, resolution, colour, and compression differences at local edit regions | Full synthesis removes the compositing seam, though other local irregularities may remain |
 | **A2** | A generator leaves a **stable fingerprint** | Upsampling and frequency-domain traces that support detection or attribution | Patterns change across models, versions, fine-tuning methods, and post-processing |
 | **A3** | Test videos **resemble the training data** | Discriminative power on the manipulation types seen during training | Deployment brings new generators, manipulation methods, identities, scenes, or recording conditions |
 | **A4** | Forensic signals **survive processing** | Low-level evidence that is still measurable at decision time | Social-media video is resized, filtered, compressed, or re-encoded several times |
@@ -94,7 +94,7 @@ The works cited in the survey, grouped as in the paper's tables, newest first. T
 Section 2 of the survey: the five-stage attack pipeline, the generative paradigms behind it, and the A1–A5 framework.
 
 <details>
-<summary><strong>Generative modelling foundations</strong> &nbsp;<sub>14 entries</sub></summary>
+<summary><strong>Generative modelling foundations</strong> &nbsp;<sub>15 entries</sub></summary>
 
 > The paradigms behind deepfake video, and the traces each one leaves.
 
@@ -119,6 +119,10 @@ Section 2 of the survey: the five-stage attack pipeline, the generative paradigm
 - [2022] **StyleGAN-V: A Continuous Video Generator with the Price, Image Quality and Perks of StyleGAN2** *Ivan Skorokhodov et al.* [[paper](https://doi.org/10.1109/cvpr52688.2022.00361)] [[code](https://github.com/universome/stylegan-v)]
 - [2022] **Video Diffusion Models** *Jonathan Ho et al.* [[paper](https://arxiv.org/abs/2204.03458)]
 
+**2021**
+
+- [2021] **On the Opportunities and Risks of Foundation Models** *Rishi Bommasani et al.* [[paper](https://arxiv.org/abs/2108.07258)]
+
 **2019**
 
 - [2019] **A style-based generator architecture for generative adversarial networks** *Tero Karras et al.* [[paper](https://doi.org/10.1109/cvpr.2019.00453)] [[code](https://github.com/NVlabs/stylegan)]
@@ -130,15 +134,11 @@ Section 2 of the survey: the five-stage attack pipeline, the generative paradigm
 </details>
 
 <details>
-<summary><strong>Preprocessing and representation</strong> &nbsp;<sub>2 entries</sub></summary>
+<summary><strong>Preprocessing and representation</strong> &nbsp;<sub>1 entry</sub></summary>
 
 **2020**
 
 - [2020] **wav2vec 2.0: A framework for self-supervised learning of speech representations** *Alexei Baevski et al.* [[paper](https://arxiv.org/abs/2006.11477)] [[code](https://github.com/facebookresearch/fairseq)]
-
-**2016**
-
-- [2016] **Joint face detection and alignment using multitask cascaded convolutional networks** *Kaipeng Zhang et al.* [[paper](https://doi.org/10.1109/lsp.2016.2603342)] [[code](https://github.com/kpzhang93/MTCNN_face_detection_alignment)]
 
 </details>
 
@@ -852,7 +852,7 @@ Section 5: what happens to forensic evidence after content enters social media.
 </details>
 
 <details>
-<summary><strong>Platform Governance and Remediation</strong> &nbsp;<sub>18 entries</sub></summary>
+<summary><strong>Platform Governance and Remediation</strong> &nbsp;<sub>19 entries</sub></summary>
 
 > Disclosure and takedown rules, platform labels, and human review, including calibration and abstention for routing items to reviewers.
 
@@ -867,6 +867,7 @@ Section 5: what happens to forensic evidence after content enters social media.
 - [2025] **Community notes reduce engagement with and diffusion of false information online** *Isaac Slaughter et al.* [[paper](https://doi.org/10.1073/pnas.2503413122)]
 - [2025] **Data (Use and Access) Act 2025** *Parliament of the United Kingdom* [[spec](https://www.legislation.gov.uk/ukpga/2025/18/section/138)]
 - [2025] **Deepfakes on Demand: The Rise of Accessible Non-Consensual Deepfake Image Generators** *Will Hawkins et al.* [[paper](https://doi.org/10.1145/3715275.3732107)]
+- [2025] **Is It Certainly a Deepfake? Reliability Analysis in Detection & Generation Ecosystem** *Neslihan Kose et al.* [[paper](https://doi.org/10.1109/ICCVW69036.2025.00035)]
 - [2025] **Labeling AI-generated media online** *Chloe Wittenberg et al.* [[paper](https://doi.org/10.1093/pnasnexus/pgaf170)]
 - [2025] **Tools to Address Known Exploitation by Immobilizing Technological Deepfakes on Websites and Networks Act (TAKE IT DOWN Act)** *United States Congress* [[spec](https://www.congress.gov/bill/119th-congress/senate-bill/146)]
 
@@ -997,7 +998,7 @@ Section 6 and Table 6. Tags show which factors a benchmark *controls* (labels an
 </details>
 
 <details>
-<summary><strong>Fully synthetic and real-world multimodal benchmarks</strong> &nbsp;<sub>5 entries</sub></summary>
+<summary><strong>Fully synthetic and real-world multimodal benchmarks</strong> &nbsp;<sub>6 entries</sub></summary>
 
 **2026**
 
@@ -1008,6 +1009,7 @@ Section 6 and Table 6. Tags show which factors a benchmark *controls* (labels an
 **2025**
 
 - [2025] **Deepfake-Eval-2024: A multi-modal in-the-wild benchmark of deepfakes circulated in 2024** *Nuria Alina Chandra et al.* [[paper](https://arxiv.org/abs/2503.02857)] [[data](https://huggingface.co/datasets/nuriachandra/Deepfake-Eval-2024)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>uncontrolled `A1–A5b` · 2,036 V / 1,820 A / 1,975 I · I/A/V · Binary detection</sub>
+- [2025] **GenWorld: Towards Detecting AI-generated Real-world Simulation Videos** *Weiliang Chen et al.* [[paper](https://arxiv.org/abs/2506.10975)]
 - [2025] **MVAD: A Benchmark Dataset for Multimodal AI-Generated Video-Audio Detection** *Yunfeng Diao et al.* [[paper](https://arxiv.org/abs/2512.00336)] [[data](https://huggingface.co/datasets/mengxuebobo/MVAD)]<br/>&nbsp;&nbsp;&nbsp;&nbsp;<sub>controls `A2, A3, A5a` · uncontrolled `A5b` · 120K · AV · Binary detection</sub>
 
 </details>
@@ -1071,7 +1073,7 @@ If you find this survey useful in your research, please cite:
 ```bibtex
 @article{raza2027deepfakes,
   title     = {Deepfakes in the Foundation-Model Era: A Survey of
-               Forensics, Generation and Distribution Across
+               Forensics, Generation, and Distribution Across
                the Social Media Lifecycle},
   author    = {Raza, Shaina and Ho, Jessee and Radwan, Ahmed Y.
                and Hafez, Mohamed and Arora, Siddharth},

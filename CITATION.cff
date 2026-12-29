@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this survey or repository, please cite it as below."
-title: "Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation and Distribution Across the Social Media Lifecycle"
+title: "Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation, and Distribution Across the Social Media Lifecycle"
 abstract: >-
   A survey of 242 works on generative audio-video deepfakes across the full
   lifecycle of creation, platform distribution, detection, provenance, and
@@ -31,7 +31,7 @@ identifiers:
     description: SSRN
 preferred-citation:
   type: article
-  title: "Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation and Distribution Across the Social Media Lifecycle"
+  title: "Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation, and Distribution Across the Social Media Lifecycle"
   authors:
     - family-names: Raza
       given-names: Shaina
@@ -55,13 +55,10 @@ preferred-citation:
 license: MIT
 year: 2027
 keywords:
-  - deepfake
   - deepfake detection
-  - video generation
-  - media forensics
+  - audiovisual forensics
+  - synthetic video generation
+  - social media
+  - cross-dataset generalization
+  - robustness to compression
   - media provenance
-  - watermarking
-  - foundation models
-  - diffusion models
-  - adversarial robustness
-  - agentic AI
