@@ -4,12 +4,12 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation, and Distribution Across the Social Media Lifecycle</title>
-    <meta name="description" content="A survey of 242 works on audio-video deepfakes, from generation to social media distribution, organized around five forensic assumptions.">
+    <meta name="description" content="A survey of 244 works on audio-video deepfakes, from generation to social media distribution, organized around five forensic assumptions.">
     <meta name="theme-color" content="#ffffff">
     <link rel="canonical" href="https://vectorinstitute.github.io/deepfakes-survey/">
     <link rel="icon" type="image/png" href="favicon.png">
     <meta property="og:title" content="Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation, and Distribution Across the Social Media Lifecycle">
-    <meta property="og:description" content="A survey of 242 works on audio-video deepfakes, from generation to social media distribution, organized around five forensic assumptions.">
+    <meta property="og:description" content="A survey of 244 works on audio-video deepfakes, from generation to social media distribution, organized around five forensic assumptions.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://vectorinstitute.github.io/deepfakes-survey/">
     <meta property="og:image" content="https://vectorinstitute.github.io/deepfakes-survey/assets/og.png">
@@ -29,7 +29,7 @@
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
   "headline": "Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation, and Distribution Across the Social Media Lifecycle",
-  "description": "A survey of 242 works on audio-video deepfakes, from generation to social media distribution, organized around five forensic assumptions.",
+  "description": "A survey of 244 works on audio-video deepfakes, from generation to social media distribution, organized around five forensic assumptions.",
   "datePublished": "2027",
   "url": "https://vectorinstitute.github.io/deepfakes-survey/",
   "sameAs": "https://doi.org/10.2139/ssrn.7761419",
@@ -106,7 +106,7 @@
         <div class="hero-card shell">
           <div class="hero-panel">
             <div class="hero-copy" data-reveal>
-              <p class="eyebrow">Survey · 242 works reviewed</p>
+              <p class="eyebrow">Survey · 244 works reviewed</p>
               <h1><span>Deepfakes in the</span><span>Foundation-Model</span><span><em>Era</em></span></h1>
               <p class="subtitle">A Survey of Forensics, Generation, and Distribution Across the Social Media Lifecycle</p>
             </div>
@@ -140,15 +140,15 @@
             Deepfake detection is usually evaluated on curated benchmarks. In the foundation-model era, a single model can
             generate a video and its soundtrack together, leaving no compositing boundary or obvious mismatch between speech
             and lip movements. Social media platforms can further weaken forensic traces through compression, resizing, and
-            re-encoding. We ask which cues remain reliable by the time a video reaches its audience. We review 242 works on
+            re-encoding. We ask which cues remain reliable by the time a video reaches its audience. We review 244 works on
             audiovisual deepfakes across generation, distribution, detection, provenance, and remediation. We organize the
             survey around five forensic assumptions that connect our taxonomy of generation methods to the cues detectors use
             and the conditions benchmarks test. These assumptions concern the presence of localized manipulation traces, the
             stability of generator fingerprints, similarity between training and test distributions, the survival of forensic
             signals after processing, and the sufficiency of evidence from a single modality or independently manipulated
-            audio and video. We code 63 detectors and 35 benchmarks against these assumptions. In our findings, 44 detectors
-            meet our design and evaluation criteria for addressing distribution shift, six for robustness to post-processing,
-            and five for both. Four benchmarks label processing conditions, and only one explicitly labels jointly generated
+            audio and video. We code 65 detectors and 35 benchmarks against these assumptions. Of the detectors, 46 meet our
+            design and evaluation criteria for addressing distribution shift, seven for robustness to post-processing, and six
+            for both. Four benchmarks label processing conditions, and only one explicitly labels jointly generated
             audio and video. We propose evaluation protocols for each assumption and recommend testing detectors on familiar
             and unseen generators before and after platform processing to distinguish the effects of distribution shift from
             the loss of forensic evidence.
@@ -203,16 +203,16 @@
           <div class="section-heading split-heading" data-reveal>
             <div>
               <p class="section-kicker">The review</p>
-              <h2>242 works in the synthesis.</h2>
+              <h2>244 works in the synthesis.</h2>
             </div>
             <p>Database searches, targeted searches, and citation tracking, January 2017 to December 2026. AI-assisted screening, with eligibility decisions verified by people.</p>
           </div>
           <div class="method-grid">
           <ol class="funnel" data-reveal>
-            <li><strong>225</strong><span>research reports</span></li>
+            <li><strong>227</strong><span>research reports</span></li>
             <li><strong>9</strong><span>standards and policy documents</span></li>
             <li><strong>8</strong><span>software and systems</span></li>
-            <li><strong>242</strong><span>works reviewed</span></li>
+            <li><strong>244</strong><span>works reviewed</span></li>
           </ol>
           <figure class="paper-figure framed-figure" data-reveal style="--ar: 2.230">
             <a class="figure-zoom" href="assets/figures/timeline.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/timeline.webp" alt="Timeline of generation methods from autoencoder face swaps in 2017 to joint audio-video generation in 2025 and 2026, showing whether assumptions A1, A2, and A5b hold in each period." width="2000" height="897" loading="lazy"></a>
@@ -232,14 +232,14 @@
             <p>See how the works cited in the survey connect in the <a href="map.html">paper map</a>.</p>
           </div>
           <div class="stats-grid">
-            <article data-reveal><strong>242</strong><span>works reviewed</span></article>
+            <article data-reveal><strong>244</strong><span>works reviewed</span></article>
             <article data-reveal><strong>62%</strong><span>from 2024 or later</span></article>
             <article data-reveal><strong>78%</strong><span>on creation and detection</span></article>
-            <article data-reveal><strong>17%</strong><span>on distribution, provenance, and remediation</span></article>
+            <article data-reveal><strong>16%</strong><span>on distribution, provenance, and remediation</span></article>
           </div>
           <div class="profile-grid">
           <figure class="figure-card" data-reveal style="--ar: 1.416">
-            <a class="figure-zoom" href="assets/figures/stage-coverage.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/stage-coverage.webp" alt="Works by primary topic: detection 109 (45.0%), creation 79 (32.6%), provenance 16 (6.6%), remediation 15 (6.2%), foundations 14 (5.8%), distribution 9 (3.7%)." width="1600" height="1130" loading="lazy"></a>
+            <a class="figure-zoom" href="assets/figures/stage-coverage.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/stage-coverage.webp" alt="Works by primary topic: detection 111 (45.5%), creation 79 (32.4%), foundations 14 (5.7%), provenance 16 (6.6%), remediation 15 (6.1%), distribution 9 (3.7%)." width="1600" height="1130" loading="lazy"></a>
             <figcaption>Primary topic and share of the corpus.</figcaption>
           </figure>
           <figure class="figure-card" data-reveal style="--ar: 1.416">
@@ -247,11 +247,11 @@
             <figcaption>Publication venues and other sources.</figcaption>
           </figure>
           <figure class="figure-card" data-reveal style="--ar: 1.416">
-            <a class="figure-zoom" href="assets/figures/year-role.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/year-role.webp" alt="Works per year by primary role, peaking at 61 in 2024, with 44 in both 2025 and 2026." width="1600" height="1130" loading="lazy"></a>
+            <a class="figure-zoom" href="assets/figures/year-role.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/year-role.webp" alt="Works per year by primary role, peaking at 61 in 2024, with 44 in 2025 and 46 in 2026." width="1600" height="1130" loading="lazy"></a>
             <figcaption>Works per year by primary role.</figcaption>
           </figure>
           <figure class="figure-card" data-reveal style="--ar: 1.416">
-            <a class="figure-zoom" href="assets/figures/arms-race.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/arms-race.webp" alt="Cumulative works on generation and detection, reaching 93 and 109 in 2026." width="1600" height="1130" loading="lazy"></a>
+            <a class="figure-zoom" href="assets/figures/arms-race.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/arms-race.webp" alt="Cumulative works on generation and detection, reaching 93 and 111 in 2026." width="1600" height="1130" loading="lazy"></a>
             <figcaption>Cumulative works on generation and detection.</figcaption>
           </figure>
           </div>
@@ -269,17 +269,17 @@
           </div>
           <div class="results">
             <article class="result" data-reveal>
-              <h3>Few of the 63 detectors handle both new data and lost signal.</h3>
-              <p><b>44</b> are designed and evaluated for unseen data (A3), but only <b>6</b> for processing such as compression (A4). Only <b>5</b> do both: ID-Reveal, LipForensics, LAA-Net, GLAD, and PhysAcou.</p>
+              <h3>Few of the 65 detectors handle both new data and lost signal.</h3>
+              <p><b>46</b> are designed and evaluated for unseen data (A3), but only <b>7</b> for processing such as compression (A4). Only <b>6</b> do both: ID-Reveal, LipForensics, LAA-Net, GLAD, PhysAcou, and Barry et al.</p>
               <figure class="code-chart">
               <div class="code-key"><span><i class="k0"></i>Mitigates (M)</span><span><i class="k1"></i>Depends (D)</span><span><i class="k2"></i>Not applicable (–)</span></div>
-              <div class="code-row"><span class="code-name"><b>A1</b> Local edit cues</span><span class="code-bar"><i class="k0" style="flex:4" title="Mitigates (M): 4">4</i><i class="k1" style="flex:19" title="Depends (D): 19">19</i><i class="k2" style="flex:40" title="Not applicable (–): 40">40</i></span></div>
-              <div class="code-row"><span class="code-name"><b>A2</b> Fingerprint</span><span class="code-bar"><i class="k0" style="flex:41" title="Mitigates (M): 41">41</i><i class="k1" style="flex:18" title="Depends (D): 18">18</i><i class="k2" style="flex:4" title="Not applicable (–): 4">4</i></span></div>
-              <div class="code-row"><span class="code-name"><b>A3</b> Train–test similarity</span><span class="code-bar"><i class="k0" style="flex:44" title="Mitigates (M): 44">44</i><i class="k1" style="flex:17" title="Depends (D): 17">17</i><i class="k2" style="flex:2" title="Not applicable (–): 2">2</i></span></div>
-              <div class="code-row"><span class="code-name"><b>A4</b> Signal survival</span><span class="code-bar"><i class="k0" style="flex:6" title="Mitigates (M): 6">6</i><i class="k1" style="flex:57" title="Depends (D): 57">57</i></span></div>
-              <div class="code-row"><span class="code-name"><b>A5a</b> One modality suffices</span><span class="code-bar"><i class="k0" style="flex:17" title="Mitigates (M): 17">17</i><i class="k1" style="flex:46" title="Depends (D): 46">46</i></span></div>
-              <div class="code-row"><span class="code-name"><b>A5b</b> Independent edits</span><span class="code-bar"><i class="k1" style="flex:10" title="Depends (D): 10">10</i><i class="k2" style="flex:53" title="Not applicable (–): 53">53</i></span></div>
-              <figcaption>63 detectors, counted from Table 3 of the paper.</figcaption>
+              <div class="code-row"><span class="code-name"><b>A1</b> Local edit cues</span><span class="code-bar"><i class="k0" style="flex:5" title="Mitigates (M): 5">5</i><i class="k1" style="flex:20" title="Depends (D): 20">20</i><i class="k2" style="flex:40" title="Not applicable (–): 40">40</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A2</b> Fingerprint</span><span class="code-bar"><i class="k0" style="flex:43" title="Mitigates (M): 43">43</i><i class="k1" style="flex:18" title="Depends (D): 18">18</i><i class="k2" style="flex:4" title="Not applicable (–): 4">4</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A3</b> Train–test similarity</span><span class="code-bar"><i class="k0" style="flex:46" title="Mitigates (M): 46">46</i><i class="k1" style="flex:16" title="Depends (D): 16">16</i><i class="k2" style="flex:3" title="Not applicable (–): 3">3</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A4</b> Signal survival</span><span class="code-bar"><i class="k0" style="flex:7" title="Mitigates (M): 7">7</i><i class="k1" style="flex:58" title="Depends (D): 58">58</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A5a</b> One modality suffices</span><span class="code-bar"><i class="k0" style="flex:18" title="Mitigates (M): 18">18</i><i class="k1" style="flex:47" title="Depends (D): 47">47</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A5b</b> Independent edits</span><span class="code-bar"><i class="k1" style="flex:11" title="Depends (D): 11">11</i><i class="k2" style="flex:54" title="Not applicable (–): 54">54</i></span></div>
+              <figcaption>65 detectors, counted from Table 3 of the paper.</figcaption>
             </figure>
             </article>
             <article class="result" data-reveal>
@@ -298,9 +298,9 @@
             </article>
           </div>
           <div class="result-cards">
-            <article data-reveal><h3><strong>19</strong> of 23</h3><p>detectors that use local cues still depend on them (A1).</p></article>
-            <article data-reveal><h3><strong>18</strong> of 44</h3><p>detectors that address new data train on FaceForensics++ and test on Celeb-DF.</p></article>
-            <article data-reveal><h3><strong>23</strong> of 63</h3><p>detectors are explicitly tested on diffusion or foundation-model outputs; for 37, we found no such test.</p></article>
+            <article data-reveal><h3><strong>20</strong> of 25</h3><p>detectors that use local cues still depend on them (A1).</p></article>
+            <article data-reveal><h3><strong>18</strong> of 46</h3><p>detectors that address new data train on FaceForensics++ and test on Celeb-DF.</p></article>
+            <article data-reveal><h3><strong>25</strong> of 65</h3><p>detectors are explicitly tested on diffusion or foundation-model outputs; for 37, we found no such test.</p></article>
             <article data-reveal><h3><strong>0</strong> studies</h3><p>of propagation we reviewed reported how long a deepfake spreads before it is first detected.</p></article>
           </div>
         </div>
