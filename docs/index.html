@@ -3,18 +3,18 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Deepfakes in the Foundation-Model Era: A Survey of Deepfake Detection, Generation and Distribution</title>
+<title>Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation, and Distribution Across the Social Media Lifecycle</title>
     <meta name="description" content="A survey of 242 works on audio-video deepfakes, from generation to social media distribution, organized around five forensic assumptions.">
     <meta name="theme-color" content="#ffffff">
     <link rel="canonical" href="https://vectorinstitute.github.io/deepfakes-survey/">
     <link rel="icon" type="image/png" href="favicon.png">
-    <meta property="og:title" content="Deepfakes in the Foundation-Model Era: A Survey of Deepfake Detection, Generation and Distribution">
+    <meta property="og:title" content="Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation, and Distribution Across the Social Media Lifecycle">
     <meta property="og:description" content="A survey of 242 works on audio-video deepfakes, from generation to social media distribution, organized around five forensic assumptions.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://vectorinstitute.github.io/deepfakes-survey/">
     <meta property="og:image" content="https://vectorinstitute.github.io/deepfakes-survey/assets/og.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="citation_title" content="Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation and Distribution Across the Social Media Lifecycle">
+    <meta name="citation_title" content="Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation, and Distribution Across the Social Media Lifecycle">
     <meta name="citation_author" content="Raza, Shaina">
     <meta name="citation_author" content="Ho, Jessee">
     <meta name="citation_author" content="Radwan, Ahmed Y.">
@@ -28,7 +28,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
-  "headline": "Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation and Distribution Across the Social Media Lifecycle",
+  "headline": "Deepfakes in the Foundation-Model Era: A Survey of Forensics, Generation, and Distribution Across the Social Media Lifecycle",
   "description": "A survey of 242 works on audio-video deepfakes, from generation to social media distribution, organized around five forensic assumptions.",
   "datePublished": "2027",
   "url": "https://vectorinstitute.github.io/deepfakes-survey/",
@@ -108,7 +108,7 @@
             <div class="hero-copy" data-reveal>
               <p class="eyebrow">Survey · 242 works reviewed</p>
               <h1><span>Deepfakes in the</span><span>Foundation-Model</span><span><em>Era</em></span></h1>
-              <p class="subtitle">A Survey of Forensics, Generation and Distribution Across the Social Media Lifecycle</p>
+              <p class="subtitle">A Survey of Forensics, Generation, and Distribution Across the Social Media Lifecycle</p>
             </div>
             <a class="hero-network" href="map.html" data-globe aria-label="Open the paper map" data-reveal><img src="assets/network.svg" alt="Network of the works cited in the survey"></a>
           </div>
@@ -137,21 +137,21 @@
           <p class="section-kicker" data-reveal>Abstract</p>
           <h2 data-reveal>Does the evidence still exist when a decision must be made?</h2>
           <p class="abstract" data-reveal>
-            Deepfake detection is usually measured on curated benchmarks, yet synthetic video often reaches audiences through
-            social-media platforms that compress, resize, re-encode, crop, and repost it before downstream detection. The
-            practical question is therefore not whether a detector separates real from fake under laboratory conditions, but
-            whether the evidence it depends on still exists at the moment a decision must be made. We review 242 works on
-            audiovisual deepfakes across creation, distribution, detection, provenance, and remediation. We organize the review
-            around five forensic assumptions on which different detectors may rely: that a manipulated region leaves a boundary,
-            that a generator leaves a stable fingerprint, that test data resemble training data, that forensic signals survive
-            processing, and that signal-level evidence, within one modality or from independently manipulated modalities, is
-            sufficient. Using these assumptions as a common lens, we present an evidence-based taxonomy of generation methods,
-            review signal-driven, learning-based, reasoning-based, agentic, and adversarially robust detection, and examine
-            provenance mechanisms including content credentials and watermarking alongside emerging disclosure and takedown
-            regulation. We code 63 detectors and 35 benchmarks against these assumptions. Among the detectors, 44 meet our design
-            and evaluation criteria for addressing distribution shift, 6 for robustness to post-processing, and 5 for both. Among
-            the benchmarks, 4 label processing conditions and only 1 explicitly labels jointly generated audio and video. We put
-            together future directions and propose evaluation protocols for testing each assumption.
+            Deepfake detection is usually evaluated on curated benchmarks. In the foundation-model era, a single model can
+            generate a video and its soundtrack together, leaving no compositing boundary or obvious mismatch between speech
+            and lip movements. Social media platforms can further weaken forensic traces through compression, resizing, and
+            re-encoding. We ask which cues remain reliable by the time a video reaches its audience. We review 242 works on
+            audiovisual deepfakes across generation, distribution, detection, provenance, and remediation. We organize the
+            survey around five forensic assumptions that connect our taxonomy of generation methods to the cues detectors use
+            and the conditions benchmarks test. These assumptions concern the presence of localized manipulation traces, the
+            stability of generator fingerprints, similarity between training and test distributions, the survival of forensic
+            signals after processing, and the sufficiency of evidence from a single modality or independently manipulated
+            audio and video. We code 63 detectors and 35 benchmarks against these assumptions. In our findings, 44 detectors
+            meet our design and evaluation criteria for addressing distribution shift, six for robustness to post-processing,
+            and five for both. Four benchmarks label processing conditions, and only one explicitly labels jointly generated
+            audio and video. We propose evaluation protocols for each assumption and recommend testing detectors on familiar
+            and unseen generators before and after platform processing to distinguish the effects of distribution shift from
+            the loss of forensic evidence.
           </p>
         </div>
       </section>
@@ -167,7 +167,7 @@
           </div>
           <div class="framework-grid">
           <div class="factor-grid">
-            <article class="factor-card" data-reveal><p class="factor-number">A1</p><h3>Boundary</h3><p>A manipulated region leaves a boundary.</p></article>
+            <article class="factor-card" data-reveal><p class="factor-number">A1</p><h3>Local edit cues</h3><p>Manipulation leaves a detectable boundary or localized inconsistency.</p></article>
             <article class="factor-card" data-reveal><p class="factor-number">A2</p><h3>Fingerprint</h3><p>A generator leaves a stable fingerprint.</p></article>
             <article class="factor-card" data-reveal><p class="factor-number">A3</p><h3>Train–test similarity</h3><p>Test videos resemble the training data.</p></article>
             <article class="factor-card" data-reveal><p class="factor-number">A4</p><h3>Signal survival</h3><p>Forensic signals survive processing.</p></article>
@@ -175,7 +175,7 @@
             <article class="factor-card" data-reveal><p class="factor-number">A5b</p><h3>Independent edits</h3><p>Audio and video are manipulated independently.</p></article>
           </div>
           <figure class="paper-figure framed-figure" data-reveal style="--ar: 1.751">
-            <a class="figure-zoom" href="assets/figures/assumptions.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/assumptions.webp" alt="Six panels showing how each assumption can fail: full synthesis has no seam, a model update changes the fingerprint, training faces differ from test scenes, re-encoding erases detail, a cloned voice accompanies original video, and a joint model synchronizes speech and lips." width="2000" height="1142" loading="lazy"></a>
+            <a class="figure-zoom" href="assets/figures/assumptions.webp" target="_blank" rel="noopener" title="Open full size"><img src="assets/figures/assumptions.webp" alt="Six panels showing how each assumption can fail: full synthesis removes the seam though local irregularities may remain, a model update changes the fingerprint, training faces differ from test scenes, re-encoding erases detail, a cloned voice accompanies original video, and a joint model synchronizes speech and lips." width="2000" height="1142" loading="lazy"></a>
             <figcaption>How each forensic assumption can fail. The spectra and waveforms are schematic.</figcaption>
           </figure>
           </div>
@@ -273,7 +273,7 @@
               <p><b>44</b> are designed and evaluated for unseen data (A3), but only <b>6</b> for processing such as compression (A4). Only <b>5</b> do both: ID-Reveal, LipForensics, LAA-Net, GLAD, and PhysAcou.</p>
               <figure class="code-chart">
               <div class="code-key"><span><i class="k0"></i>Mitigates (M)</span><span><i class="k1"></i>Depends (D)</span><span><i class="k2"></i>Not applicable (–)</span></div>
-              <div class="code-row"><span class="code-name"><b>A1</b> Boundary</span><span class="code-bar"><i class="k0" style="flex:4" title="Mitigates (M): 4">4</i><i class="k1" style="flex:19" title="Depends (D): 19">19</i><i class="k2" style="flex:40" title="Not applicable (–): 40">40</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A1</b> Local edit cues</span><span class="code-bar"><i class="k0" style="flex:4" title="Mitigates (M): 4">4</i><i class="k1" style="flex:19" title="Depends (D): 19">19</i><i class="k2" style="flex:40" title="Not applicable (–): 40">40</i></span></div>
               <div class="code-row"><span class="code-name"><b>A2</b> Fingerprint</span><span class="code-bar"><i class="k0" style="flex:41" title="Mitigates (M): 41">41</i><i class="k1" style="flex:18" title="Depends (D): 18">18</i><i class="k2" style="flex:4" title="Not applicable (–): 4">4</i></span></div>
               <div class="code-row"><span class="code-name"><b>A3</b> Train–test similarity</span><span class="code-bar"><i class="k0" style="flex:44" title="Mitigates (M): 44">44</i><i class="k1" style="flex:17" title="Depends (D): 17">17</i><i class="k2" style="flex:2" title="Not applicable (–): 2">2</i></span></div>
               <div class="code-row"><span class="code-name"><b>A4</b> Signal survival</span><span class="code-bar"><i class="k0" style="flex:6" title="Mitigates (M): 6">6</i><i class="k1" style="flex:57" title="Depends (D): 57">57</i></span></div>
@@ -287,7 +287,7 @@
               <p><b>21</b> provide disjoint splits (A3), but only <b>4</b> label processing conditions (A4): FaceForensics++, the ASVspoof series, DecepTIV, and AT-ADD. <b>None</b> controls all six factors.</p>
               <figure class="code-chart">
               <div class="code-key"><span><i class="k0"></i>Controlled (C)</span><span><i class="k1"></i>Uncontrolled (U)</span><span><i class="k2"></i>Absent (N)</span></div>
-              <div class="code-row"><span class="code-name"><b>A1</b> Boundary</span><span class="code-bar"><i class="k0" style="flex:16" title="Controlled (C): 16">16</i><i class="k1" style="flex:2" title="Uncontrolled (U): 2">2</i><i class="k2" style="flex:17" title="Absent (N): 17">17</i></span></div>
+              <div class="code-row"><span class="code-name"><b>A1</b> Local edit cues</span><span class="code-bar"><i class="k0" style="flex:16" title="Controlled (C): 16">16</i><i class="k1" style="flex:2" title="Uncontrolled (U): 2">2</i><i class="k2" style="flex:17" title="Absent (N): 17">17</i></span></div>
               <div class="code-row"><span class="code-name"><b>A2</b> Fingerprint</span><span class="code-bar"><i class="k0" style="flex:17" title="Controlled (C): 17">17</i><i class="k1" style="flex:16" title="Uncontrolled (U): 16">16</i><i class="k2" style="flex:2" title="Absent (N): 2">2</i></span></div>
               <div class="code-row"><span class="code-name"><b>A3</b> Train–test similarity</span><span class="code-bar"><i class="k0" style="flex:21" title="Controlled (C): 21">21</i><i class="k1" style="flex:10" title="Uncontrolled (U): 10">10</i><i class="k2" style="flex:4" title="Absent (N): 4">4</i></span></div>
               <div class="code-row"><span class="code-name"><b>A4</b> Signal survival</span><span class="code-bar"><i class="k0" style="flex:4" title="Controlled (C): 4">4</i><i class="k1" style="flex:12" title="Uncontrolled (U): 12">12</i><i class="k2" style="flex:19" title="Absent (N): 19">19</i></span></div>
@@ -298,7 +298,7 @@
             </article>
           </div>
           <div class="result-cards">
-            <article data-reveal><h3><strong>19</strong> of 23</h3><p>detectors that use boundary or local cues still depend on them (A1).</p></article>
+            <article data-reveal><h3><strong>19</strong> of 23</h3><p>detectors that use local cues still depend on them (A1).</p></article>
             <article data-reveal><h3><strong>18</strong> of 44</h3><p>detectors that address new data train on FaceForensics++ and test on Celeb-DF.</p></article>
             <article data-reveal><h3><strong>23</strong> of 63</h3><p>detectors are explicitly tested on diffusion or foundation-model outputs; for 37, we found no such test.</p></article>
             <article data-reveal><h3><strong>0</strong> studies</h3><p>of propagation we reviewed reported how long a deepfake spreads before it is first detected.</p></article>
@@ -316,7 +316,7 @@
             <p>Use matched clips from seen and unseen generators, before and after platform processing.</p>
           </div>
           <div class="checklist">
-            <article data-reveal><h3>A1 · Boundaries</h3><p>Compare composites and fully generated clips against matched authentic controls.</p></article>
+            <article data-reveal><h3>A1 · Local edit cues</h3><p>Compare local edits and full synthesis with matched originals. Stratify by local cue.</p></article>
             <article data-reveal><h3>A2 · Fingerprints</h3><p>Hold out entire generator families, then test unseen checkpoints and model chains within known families.</p></article>
             <article data-reveal><h3>A3 · Data shift</h3><p>Test on later releases, varying generator, domain, or identity separately.</p></article>
             <article data-reveal><h3>A4 · Processing</h3><p>Pair originals with copies after upload, repeated sharing, screen recording, or audio transcoding.</p></article>
@@ -341,7 +341,7 @@
             <div class="citation-box" data-reveal>
               <pre><code id="bibtex">@article{raza2027deepfakes,
   title     = {Deepfakes in the Foundation-Model Era: A Survey of
-               Forensics, Generation and Distribution Across
+               Forensics, Generation, and Distribution Across
                the Social Media Lifecycle},
   author    = {Raza, Shaina and Ho, Jessee and Radwan, Ahmed Y.
                and Hafez, Mohamed and Arora, Siddharth},
